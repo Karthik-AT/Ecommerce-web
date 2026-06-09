@@ -1,0 +1,12 @@
+target/
+.tomcat/
+.maven/
+node_modules/
+*.log
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+*.class
+bin/
